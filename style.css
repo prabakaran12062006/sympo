@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap');
+
+:root {
+  --metal-bg: #17191c;
+  --metal-edge: #22242b;
+  --metal-dark: #181a1b;
+  --metal-highlight: #bfc2c7;
+  --metal-shadow: #44474c;
+  --accent-fog: #d8dadc11;
+  --gear-grey: #4a4d52;
+  --text-silver: #c5c7cc;
+  --accent-blue: #48b7f6;
+  --accent-gold: #d4af37; /* Gold color */
+  --shine-gradient: linear-gradient(110deg, #23272b 10%, #424549 25%, #d5d7db 35%, #23272b 66%, #141414 100%);
+  --font-main: 'Montserrat', sans-serif;
+}
+
+body {
+  background: radial-gradient(ellipse at 70% 20%, #35394144 0%, transparent 70%),
+              linear-gradient(145deg, #191c1d 60%, #23272b 90%);
+  color: var(--text-silver);
+  font-family: var(--font-main);
+  letter-spacing: 0.08em; /* Increased spacing for readability */
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+header {
+  background: var(--shine-gradient);
+  border-bottom: 2px solid #2a2c2e;
+  box-shadow: 0 3px 40px #1119, 0 2px 24px #fff2;
+  text-align: center;
+  position: relative;
+  padding: 62px 0 32px 0;
+  text-shadow: 0 2px 6px #955c00, 0 5px 15px #d4af37cc; /* Gold shadow for depth */
+}
+
+header h1 {
+  font-size: 3.3rem;
+  letter-spacing: 0.15em;
+  color: var(--accent-gold);
+  background: linear-gradient(45deg, #d4af37, #f5e06a, #d4af37);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 
+    1px 1px 1px #5a4300,
+    2px 2px 3px #d4af3750,
+    0 0 10px #ffd70099; /* 3D glow effect */
+  font-family: var(--font-main);
+  font-weight: 600;
+}
+
+nav {
+  background: linear-gradient(90deg, #23272b 90%, #7e8185 100%);
+  padding: 16px 0;
+  border-bottom: 1px solid #353941;
+  text-align: center;
+  position: relative;
+}
+
+nav a {
+  color: var(--accent-gold);
+  text-decoration: none;
+  margin: 0 22px;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  text-shadow: 0 1px 3px #a8996a;
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+nav a:hover {
+  color: #ffea00;
+  border-bottom: 2px solid #ffd700;
+  text-shadow: 0 0 10px #ffea00, 0 0 20px #ffd700;
+}
+
+.card {
+  background: linear-gradient(120deg, #202225 10%, #414449 100%);
+  border: 1.5px solid #545458;
+  color: var(--text-silver);
+  box-shadow: inset 2px 2px 5px #444, inset -2px -2px 5px #666; /* 3D inset effect */
+  border-radius: 14px;
+  padding: 28px 22px;
+  font-family: var(--font-main);
+  letter-spacing: 0.06em;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  border-color: var(--accent-gold);
+  background: linear-gradient(110deg, #414449 50%, #222225 100%);
+  box-shadow: 0 2px 48px #d4af3755, 0 2px 24px #ffd700cc;
+}
+
+footer {
+  background: linear-gradient(90deg, #17181a, #1d2326 86%);
+  color: #bba53d;
+  text-align: center;
+  padding: 30px 10px;
+  border-top: 2px solid #6e6900;
+  box-shadow: 0 -2px 28px #6e690080;
+  margin-top: 70px;
+  font-family: var(--font-main);
+  letter-spacing: 0.06em;
+  text-shadow: 1px 1px 2px #6e6900;
+}
+
+/* Gear accents updated with gold gradients */
+.gear {
+  width: 60px; 
+  height: 60px;
+  background: radial-gradient(circle at 65% 40%, #f9f6df 6%, #9d8b2d 50%, #5f5200 100%);
+  border-radius: 50%;
+  box-shadow: 0 0 14px #d4af3750 inset;
+  position: absolute;
+  animation: gear-rotate 20s linear infinite;
+}
+
+/* Animation remains the same */
+@keyframes gear-rotate {
+  100% { transform: rotate(360deg);}
+}
+
+/* Additional fog, body, and general styling remain consistent with your metallic look */
+.card {
+  background: linear-gradient(120deg, #202225 10%, #414449 100%);
+  border: 1.5px solid #545458;
+  color: var(--text-silver);
+  box-shadow: inset 2px 2px 5px #444, inset -2px -2px 5px #666;
+  border-radius: 14px;
+  padding: 28px 22px;
+  letter-spacing: 0.06em;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  transform: scale(1);
+}
+
+.card:hover {
+  transform: scale(1.03);
+  border-color: var(--accent-gold);
+  background: linear-gradient(110deg, #414449 50%, #222225 100%);
+  box-shadow: 0 2px 48px #d4af3755, 0 2px 24px #ffd700cc;
+}
